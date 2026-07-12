@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/sworajkhadka/Downloads/movie-recommender && echo --- && ls /Users/sworajkhadco/Downloads/movie-recommender 2>/dev/null; ls src/ 2>/dev/null; find /Users/sworajkhadka/Downloads/movie-recommender -maxdepth 2 -type f)",
+      "Read(//Users/sworajkhadco/Downloads/**)",
+      "Bash(python3 -m py_compile src/tmdb.py src/recommender.py src/ranker.py main.py)",
+      "Bash(python3 -m py_compile /Users/sworajkhadka/Downloads/movie-recommender/main.py)"
+    ]
+  }
+}

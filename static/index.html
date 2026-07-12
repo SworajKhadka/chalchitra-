@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chalchitra</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="landingView">
+    <div id="heroCollage" class="hero-collage">
+      <div class="hero-tile hero-tile-1"><img class="hero-tile-img" /></div>
+      <div class="hero-tile hero-tile-2"><img class="hero-tile-img" /></div>
+      <div class="hero-tile hero-tile-3"><img class="hero-tile-img" /></div>
+      <div class="hero-tile hero-tile-4"><img class="hero-tile-img" /></div>
+      <div class="hero-tile hero-tile-5"><img class="hero-tile-img" /></div>
+    </div>
+    <div class="landing-overlay"></div>
+    <div class="landing-panel">
+      <h1 class="landing-title fade-up" style="animation-delay:0.1s">Chalchitra</h1>
+      <p class="landing-tagline fade-up" style="animation-delay:0.25s">Tell us what you loved. We'll find what's next.</p>
+      <div class="landing-search fade-up" style="animation-delay:0.4s">
+        <input type="text" id="landingMovieInput" list="landingTitleSuggestions" placeholder="e.g. The Godfather" />
+        <datalist id="landingTitleSuggestions"></datalist>
+        <button id="landingSearchBtn">Find</button>
+      </div>
+      <p id="rotatingQuote" class="rotating-quote fade-up" style="animation-delay:0.55s"></p>
+      <p class="landing-skip fade-up" style="animation-delay:0.7s"><a href="#" id="skipSearchLink">or just browse without searching →</a></p>
+    </div>
+  </div>
+
+  <div id="appView" style="display: none;">
+    <div class="container">
+      <h1>Chalchitra</h1>
+      <p class="subtitle">Type a movie you like — we'll find similar ones and rank them by rating.</p>
+
+      <div class="search-box">
+        <input type="text" id="movieInput" list="titleSuggestions" placeholder="e.g. The Hangover" />
+        <datalist id="titleSuggestions"></datalist>
+        <button id="searchBtn">Recommend</button>
+      </div>
+
+      <div class="mode-selector">
+        <button class="mode-btn" data-alpha="1.0">Best Match</button>
+        <button class="mode-btn active" data-alpha="0.5">Balanced</button>
+        <button class="mode-btn" data-alpha="0.0">Highest Rated</button>
+      </div>
+      <p class="alpha-caption" id="alphaCaption">
+        Showing a mix of thematically similar movies and their overall rating quality.
+      </p>
+
+      <div id="referenceCard"></div>
+      <div id="status"></div>
+      <div id="results" class="results-grid"></div>
+    </div>
+  </div>
+
+  <div id="detailsModal" class="modal-overlay">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close">&times;</button>
+      <div id="detailsBody"></div>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
